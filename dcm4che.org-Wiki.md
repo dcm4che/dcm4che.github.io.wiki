@@ -1,4 +1,4 @@
-Welcome to the dcm4che.org Wiki
+Welcome to the dcm4che.org Wiki!
 
 The Wiki is a source of information and documentation for the various projects created by the dcm4che community. The information is both targeted for users and developers of the software. This is also your place. If you find specific information within this Wiki outdated, incomplete or missing, then please do not hesitate to update the contents, add additional comments, write new HowTos and so on. Enjoy!
 
